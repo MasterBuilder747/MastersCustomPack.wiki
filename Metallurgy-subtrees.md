@@ -1,0 +1,1 @@
+After ore harvesting, anything to do with how the metal is processed is explained here:
