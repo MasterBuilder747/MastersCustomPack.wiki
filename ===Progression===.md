@@ -30,6 +30,6 @@ To simplify progression in this massive pack, progression will be separated into
 * ember production, transfer, storage
 * mana production, transfer, storage
 * exploration (another major element in the pack, mostly affects maps)
-
+* redstone (and automation elements)
 
 
