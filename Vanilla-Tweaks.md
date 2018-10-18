@@ -15,3 +15,7 @@ Crafting tweaks:
 * any recipe where you can change how a block looks (ex: smooth sandstone, chiseled, etc) will be removed in favor of simply chiseling the block to its other type.
 * 
 
+Other tweaks:
+* because of how the emerald is a major gem in this pack, it will be removed as a trading component for village trades in favor of the value of it.
+
+
