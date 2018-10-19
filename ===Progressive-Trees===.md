@@ -31,5 +31,6 @@ To simplify progression in this massive pack, progression will be separated into
 * mana production, transfer, storage
 * exploration (another major element in the pack, mostly affects maps)
 * redstone (and automation elements)
+* cosmetic (includes block placing, building, etc.)
 
 
