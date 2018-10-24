@@ -174,3 +174,52 @@ prismarine: a very rare material, has aquatic properties and has some uses in ot
 -netronium
 
 -infinity
+
+alloys to add:
+i iron
+t tin
+c copper
+b bismuth (TE centrifuge tungesten)
+g gold
+wi wrought iron
+al alumuinum
+ch chrome (chromium)
+ni nickel
+le lead
+co cobalt
+mg maganese (tungsten)
+si silver
+ti titanium
+
+soldering alloy (9 t, 1 a)
+battery alloy (4 le, 1 a)
+annealed copper (1 c)
+
+kanthal (1 wi, 1 al, 1 ch)
+wroght iron (i)
+nichrome (4 ni, 1 ch)
+cupronickel (1 c, 1 ni)
+tin alloy (1 t, 1 wi)
+magnalium (1 mg, 2 al)
+rose gold (1 c, 4 g)
+sterling silver (1 c, 4 si)
+niobium titanium (1 ni, 1 ti)
+blue steel (1 rose gold, 1 brass, 2 steel, 4 black steel)
+red steel (1 sterling silver, 1 bismuth bronze, 2 steel , 4 black steel)
+stainless steel (6 wi, 1 ch, 1 mg, 1 ni)
+cobalt brass (7 brass, 1 al, 1 co)
+bismuth bronze (1 b, 4 brass)
+black bronze (2 electrum, 3 c)
+black steel (1 ni, 1 black bronze, 3 steel)
+red alloy (1 c, 4 redstone)
+
+Base metals
+Aquarium: (2 c, 1 z, 1 prismarine crystal)
+Pewter: (1 c 1 t 1 le)
+Star steel: (end ore), single metal, unless there is implementation later
+Adamantine (nether ore)
+Nuclearcraft
+Ferroboron: (1 steel, 1 boron)
+Tough: (1 ferroboron, 1 lithium)
+Hard carbon: (2 graphite, 1 diamond (dust?)
+
