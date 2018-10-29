@@ -9,11 +9,11 @@ Early game: The grind for survival and basic things!
 2. Immersive Engineering (Machines are gated behind stages to ensure progression, also some like the arc furnace, are ruled out for now)
 3. Immersive Petroleum (The start of oil processing, lubricant used for compressed iron)
 4. Immersive Tech (better power gen [4096], distilled water is only required and steam to make compressed iron)
-4. Pnematiccraft (oil processing pt2): Make PCBs with pressure chamber > Use them for assembly line > use that for the refinery
-5. Magneticcraft (oil processing pt3)
-Mid game: the start of 1-block magic box automation!
+4. Pnematiccraft (oil processing pt2): Make PCBs with pressure chamber > Use them for assembly line > use that for the refinery, produces LPG, Kerosene, and PnC gasoline [IP gasoline is different!]
+5. Magneticcraft (oil processing pt3): use PnC PCBs for block components for blocks to start > produces steam and power (MnC Joules) more efficiently [steam gen, solar tower/mirror, etc.] > refinery once certain machines are made
+Mid game: the start of 1-block magic box automation! Requires magic progression first!!!
 6. Industrial Foregoing (requires some magic tree progression up to this point, more details on that page)
-7. Thermal Expansion and EnderIO (the two are played together, since it was very hard to firgure out which was more powerful in terms of machines and resources, etc.)
+7. Thermal Expansion and EnderIO (the two are played together, since it was very hard to figure out which was more powerful in terms of machines and resources, etc.)
 Late Game: Advanced resources and beyond! Mass automation!
 8. Tech reborn and Advanced Rocketry (more freedom, both need to be played together) (Zirconium)
 10. Nuclearcraft (highest chemical processing and power gen [almost])
