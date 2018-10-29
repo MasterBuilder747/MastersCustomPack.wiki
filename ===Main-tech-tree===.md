@@ -7,8 +7,9 @@ Early game: The grind for survival and basic things!
 0. Metals (TiC, IE alloy furnace)
 1. Factory Tech (excludes end game of mod, added later on) (once you make the Quartz synthesizer, you start gem prospecting)
 2. Immersive Engineering (Machines are gated behind stages to ensure progression, also some like the arc furnace, are ruled out for now)
-3. Immersive Petroleum (The start of oil processing)
-4. Pnematiccraft (oil processing pt2)
+3. Immersive Petroleum (The start of oil processing, lubricant used for compressed iron)
+4. Immersive Tech (better power gen [4096], distilled water is only required and steam to make compressed iron)
+4. Pnematiccraft (oil processing pt2): Make PCBs with pressure chamber > Use them for assembly line > use that for the refinery
 5. Magneticcraft (oil processing pt3)
 Mid game: the start of 1-block magic box automation!
 6. Industrial Foregoing (requires some magic tree progression up to this point, more details on that page)
