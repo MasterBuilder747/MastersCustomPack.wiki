@@ -2,7 +2,8 @@ The tech tree is essentially the backbone of all progression in this pack. By th
 
 Progression is goes through each major tech mod, but there are some exceptions, as noted. These will also e seperated by stages to group some together or to separate some apart:
 
-Early game: The grind for survival and basic things!
+*Early game: The grind for survival and basic things!*
+
 05. Early game (Charcoal pit, Horsepower, Tinkers Ccomplement)
 0. Metals (TiC, IE alloy furnace), better tools
 1. Factory Tech (excludes end game of mod, added later on) (once you make the Quartz synthesizer, you start gem prospecting)
@@ -14,7 +15,9 @@ Early game: The grind for survival and basic things!
 Mid game: the start of 1-block magic box automation! Requires magic progression first!!!
 6. Industrial Foregoing (requires some magic tree progression up to this point, more details on that page)
 7. Thermal Expansion and EnderIO (the two are played together, since it was very hard to figure out which was more powerful in terms of machines and resources, etc.)
-Late Game: Advanced resources and beyond! Mass automation!
+
+*Late Game: Advanced resources and beyond! Mass automation!*
+
 8. Tech reborn and Advanced Rocketry (more freedom, both need to be played together) (Zirconium)
 10. Nuclearcraft (highest chemical processing and power gen [almost])
 11. Mekanism (5x ores, max out everything!)
