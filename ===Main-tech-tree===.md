@@ -5,7 +5,9 @@ Progression is goes through each major tech mod, but there are some exceptions, 
 Early game: The grind for survival and basic things!
 
 a. Early game (Charcoal pit, Horsepower, Tinkers Ccomplement)
+
 b. Metals (TiC, IE alloy furnace), better tools
+
 
 1. Factory Tech (excludes end game of mod, added later on) (once you make the Quartz synthesizer, you start gem prospecting)
 2. Immersive Engineering (Machines are gated behind stages to ensure progression, also some like the arc furnace, are ruled out for now)
