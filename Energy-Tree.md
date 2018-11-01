@@ -1,0 +1,39 @@
+Almost all of the mods in AAA use the RF system as its energy source. I did this on purpose, so avoid any conversion issues and the old nature of some other mods that may be buggy. That's why i excluded Buildcraft's MJ system and IC2's EU system. The mods that have different power sources really aren't significant, only exist in the realm of that mod, and are easy to generate quickly once you get into the mod. The exceptions are:
+
+* Magneticcraft's Joule system (which is based on real-world electricity ith Watts and Volts)
+* Pnematiccraft's pressure system in Bar and mL of air
+* Extra Utilities's GP system [but also uses RF]
+
+Other than those three mods, all other mods in the pack use RF as its primary power system, which makes RF VERY important for generating over the course of your progression.
+
+This power cannot be wasted all the time, that's wasting resources! That is where power storage comes into place, and early in Calculator, you have the ability to do that. Here is the progression line for power storage, in RF:
+
+* Calculator Power cube, 5k
+* Calculator Advanced Power cube, 10k
+* IE LV capacitor, 50k
+* IE MV capacitor, 100k
+* IE HV capacitor, 500k
+* TE basic capacitor, 1M
+* TE hardened capacitor, 4M
+* TE reinforced capacitor, 9M
+* TE sigalum capacitor, 16M
+* TE resonant capacitor, 25M
+* EiO basic capacitor, 1M*
+* EiO energetic capacitor, 5M*
+* EiO vibrant capacitor, 25M*
+* DE t1 orb, 45.5M
+* DE t2 orb, 273M
+* DE t3 orb, 1.64B
+* DE t4 orb, 9.88B
+* DE t5 orb, 59.3B
+* DE t6 orb, 356B
+* DE t7 orb, 2.14T
+* DE t8 orb, 9.223q, or 9,223,372,036,854,775,807, or 2^63-1
+
+(*) Ender io has a progression line that is in conjunction with thermal expansion in the tech tree, so therefore both capacitors have the same range of power storage as the latter. See the tech tree info for more details.
+
+RF is first generated at the end of Factory tech, 30 RF/t, when automated, which is not all that bad when going into immersive engineering. This is the generation rate at which RF is generated. This value with be used at the factor at which mods require for further progression into more tech. Of course, 30 RF/t is not nearly enough when generating power for all machines. It would take forever to progress. Here is the progression line for power generation, in RF/t:
+
+* FT dynamo (30) [battery automation]
+* Calculator hank crank (3.4) [simple right clicking]
+* 
