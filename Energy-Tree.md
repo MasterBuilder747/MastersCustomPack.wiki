@@ -6,11 +6,28 @@ Almost all of the mods in AAA use the RF system as its energy source. I did this
 
 Other than those three mods, all other mods in the pack use RF as its primary power system, which makes RF VERY important for generating over the course of your progression.
 
-RF is first generated at the end of Factory tech, 30 RF/t, when automated, which is not all that bad when going into immersive engineering. This is the generation rate at which RF is generated. This value with be used at the factor at which mods require for further progression into more tech. Of course, 30 RF/t is not nearly enough when generating power for all machines. It would take forever to progress. Here is the progression line for power generation, in RF/t:
+RF is first generated at the end of Factory tech, 30 RF/t, when automated, which is not all that bad when going into immersive engineering. This is the generation rate at which RF is generated. This value with be used at the factor at which mods require for further progression into more tech. Of course, 30 RF/t is not nearly enough when generating power for all machines. It would take forever to progress. Also note that all simple (coal) generators will be disabled including all ex2 generators except for the rainbow generator. Here is the progression line for power generation, in maximum Rf/t that can possibly be achieved:
 
-* FT dynamo (30) [battery automation]
-* Calculator hank crank (3.4) [simple right clicking]
-* 
+* hand crank (3.4)
+* FT dynamo (30)
+* Wind (50)
+* Waterwheel (90)
+* AA canola (~1k per oil generator)
+* IE Diesel generator (4096)
+* Deep Resonance (15k)
+* Advanced gens (Also 20k)
+* TE dynamos (20k+ each), amount made will be limited
+* ET solar/lunar (100k+)*
+* TR fusion reactor (131k)
+* Solar flux (512k)*
+* Calculator (~1M)
+* Nuclearcraft (default: 3.8 M)
+* Extra utilities rainbow gen (20 M)
+* Mekanism reactor (50M)
+* DE reactor (100+ M)
+* Reactorcraft modular machine (1-2.1B, the most expensive and hardest to automate, requires everything to be put together)
+
+(*) Solar panels will require extensive amounts more of materials than other generation options as they are passive power
 
 Of course, this generated power needs to be transferred without the use of power cables. Simliar to generation, the cables are what really allows for the player to have a power progression. With the nature of pipes, they will only allow a certain amount of RF/t before it caps. Don't worry, this isn't Gregtech or IC2, things won't explode. But it might just be a bit depressing...So it is important that you upgrade your RF cabling/piping BEFORE you upgrade your generation. Cables always need to be at a higher rate than the generation. So here is the progression line, in RF/t:
 
