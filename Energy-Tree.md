@@ -6,7 +6,20 @@ Almost all of the mods in AAA use the RF system as its energy source. I did this
 
 Other than those three mods, all other mods in the pack use RF as its primary power system, which makes RF VERY important for generating over the course of your progression.
 
-This power cannot be wasted all the time, that's wasting resources! That is where power storage comes into place, and early in Calculator, you have the ability to do that. Here is the progression line for power storage, in RF:
+RF is first generated at the end of Factory tech, 30 RF/t, when automated, which is not all that bad when going into immersive engineering. This is the generation rate at which RF is generated. This value with be used at the factor at which mods require for further progression into more tech. Of course, 30 RF/t is not nearly enough when generating power for all machines. It would take forever to progress. Here is the progression line for power generation, in RF/t:
+
+* FT dynamo (30) [battery automation]
+* Calculator hank crank (3.4) [simple right clicking]
+* 
+
+Of course, this generated power needs to be transferred without the use of power cables. Simliar to generation, the cables are what really allows for the player to have a power progression. With the nature of pipes, they will only allow a certain amount of RF/t before it caps. Don't worry, this isn't Gregtech or IC2, things won't explode. But it might just be a bit depressing...So it is important that you upgrade your RF cabling/piping BEFORE you upgrade your generation. Cables always need to be at a higher rate than the generation. So here is the progression line, in RF/t:
+
+* IE LV cabling (256)
+* IE MV cabling (1024)
+* IE HV cabling (4096)
+* 
+
+Power cannot be wasted all the time, that's wasting resources! That is where power storage comes into place, and early in Calculator, you have the ability to do that. Here is the progression line for power storage, in RF:
 
 * Calculator Power cube, 5k
 * Calculator Advanced Power cube, 10k
@@ -32,8 +45,3 @@ This power cannot be wasted all the time, that's wasting resources! That is wher
 
 (*) Ender io has a progression line that is in conjunction with thermal expansion in the tech tree, so therefore both capacitors have the same range of power storage as the latter. See the tech tree info for more details.
 
-RF is first generated at the end of Factory tech, 30 RF/t, when automated, which is not all that bad when going into immersive engineering. This is the generation rate at which RF is generated. This value with be used at the factor at which mods require for further progression into more tech. Of course, 30 RF/t is not nearly enough when generating power for all machines. It would take forever to progress. Here is the progression line for power generation, in RF/t:
-
-* FT dynamo (30) [battery automation]
-* Calculator hank crank (3.4) [simple right clicking]
-* 
