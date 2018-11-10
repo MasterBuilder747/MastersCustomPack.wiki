@@ -12,7 +12,7 @@ Here is the progression line for power generation, in maximum Rf/t that can poss
 
 (*) not affected by tech progression
 
-Calculator (only power cube and adv power cube, 1k and 5k)
+Calculator (only power cube and adv power cube, 5k and 10k)
 
 IE LV Power transfer and storage (256 RF/t, 50k)
 
@@ -20,6 +20,9 @@ IE LV Power transfer and storage (256 RF/t, 50k)
 * FT dynamo (30)
 * IE Wind (50) (requires kinetic dynamo)
 * IE Waterwheel (90)
+
+
+
 * AA canola (~1k per oil generator)
 * IE Diesel generator (4096)
 * Deep Resonance (15k)
