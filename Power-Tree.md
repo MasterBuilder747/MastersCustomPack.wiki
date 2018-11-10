@@ -1,4 +1,4 @@
-Almost all of the mods in AAA use the RF system as its energy source. I did this on purpose, so avoid any conversion issues and the old nature of some other mods that may be buggy. That's why i excluded Buildcraft's MJ system and IC2's EU system. The mods that have different power sources really aren't significant, only exist in the realm of that mod, and are easy to generate quickly once you get into the mod. The exceptions are:
+Almost all of the mods in AAA use the RF system as its power source. I did this on purpose, so avoid any conversion issues and the old nature of some other mods that may be buggy. That's why i excluded Buildcraft's MJ system and IC2's EU system. The mods that have different power sources really aren't significant, only exist in the realm of that mod, and are easy to generate quickly once you get into the mod. The exceptions are:
 
 * Magneticcraft's Joule system (which is based on real-world electricity ith Watts and Volts)
 * Pnematiccraft's pressure system in Bar and mL of air
@@ -6,12 +6,20 @@ Almost all of the mods in AAA use the RF system as its energy source. I did this
 
 Other than those three mods, all other mods in the pack use RF as its primary power system, which makes RF VERY important for generating over the course of your progression.
 
-RF is first generated at the end of Factory tech, 30 RF/t, when automated, which is not all that bad when going into immersive engineering. This is the generation rate at which RF is generated. This value with be used at the factor at which mods require for further progression into more tech. Of course, 30 RF/t is not nearly enough when generating power for all machines. It would take forever to progress. Also note that all simple (coal) generators will be disabled including all ex2 generators except for the rainbow generator. Here is the progression line for power generation, in maximum Rf/t that can possibly be achieved:
+RF is first generated at the end of Factory tech, 30 RF/t, when automated, which is not all that bad when going into immersive engineering. This is the generation rate at which RF is generated. This value with be used at the factor at which mods require for further progression into more tech. Of course, 30 RF/t is not nearly enough when generating power for all machines. It would take forever to progress. Also note that all simple (coal) generators will be disabled including all ex2 generators except for the rainbow generator. 
 
-* hand crank (3.4)
+Here is the progression line for power generation, in maximum Rf/t that can possibly be achieved, with the power transfer values for each mod. Note that this closely follows the tech progression and to get better power gen will require progression from that mod:
+
+(*) not affected by tech progression
+
+Calculator (only power cube and adv power cube, 1k and 5k)
+
+IE LV Power transfer and storage (256 RF/t, 50k)
+
+* hand crank (3.4)*
 * FT dynamo (30)
-* Wind (50)
-* Waterwheel (90)
+* IE Wind (50) (requires kinetic dynamo)
+* IE Waterwheel (90)
 * AA canola (~1k per oil generator)
 * IE Diesel generator (4096)
 * Deep Resonance (15k)
