@@ -1,6 +1,6 @@
-The tech tree is essentially the backbone of all progression in this pack. By the end of it, you would have completed all of the other progression trees that go along with it in the pack. Note that you also need to start with it to start others.
+The tech tree is essentially the backbone of all progression in this pack. It progresses closely with the main magic tree. It also influences all other progression trees, but they are usually not required for progression here.
 
-Progression is goes through each major tech mod, but there are some exceptions, as noted. These will also e seperated by stages to group some together or to separate some apart:
+Progression goes through each major tech mod, but there are some exceptions, as noted. These will also be separated by stages to group some together or to separate some apart:
 
 Early game: The grind for survival and basic things!
 
