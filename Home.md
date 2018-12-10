@@ -8,7 +8,7 @@ Current state for pack development:
 Normal Pack:
 * add and experiment with mods (0.1-0.5) [x]
 * core phase: main tech and magic prog (0.6.x) [-]
-* add in all other prog trees (0.7.x) []
+* add in all other prog trees (0.7.x) [-]
 * exploration phase: world gen (0.8.x) []
 * resource rebalencing of costs (0.9.x) []
 * Pack official release after final playtesting (1.0.x) []
