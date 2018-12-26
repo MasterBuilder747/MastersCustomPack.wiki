@@ -1,12 +1,14 @@
 The tech tree is essentially the backbone of all progression in this pack. It progresses closely with the main magic tree. It also influences all other progression trees, but they are usually not required for progression here.
 
+Although this pack does have a lot of tech mods, it should be noted that compared to magic mods, tech mods do not have nearly as much content as magic mods. You will have a much easier time progressing each tech mod than magic mod.
+
 Progression goes through each major tech mod, but there are some exceptions, as noted. These will also be separated by stages to group some together or to separate some apart:
 
 Early game: The grind for survival and basic things!
 
-a. Early game (Charcoal pit, Horsepower, Tinkers Ccomplement)
+   a. Early game (Charcoal pit, Horsepower, Tinkers Ccomplement)
 
-b. Metals (TiC, IE alloy furnace), better tools
+   b. Metals (TiC, IE alloy furnace), better tools
 
 
 1. Factory Tech (excludes end game of mod, added later on) (once you make the Quartz synthesizer, you start gem prospecting)
