@@ -6,7 +6,7 @@ Progression goes through each major tech mod, but there are some exceptions, as 
 
 Early game: The grind for survival and basic things!
 
--1. Early game (Charcoal pit, Horsepower, Tinkers Complement)
+1. Early game (Charcoal pit, Horsepower, Tinkers Complement)
 
 0. Metals (TiC, IE alloy furnace), better tools
 
