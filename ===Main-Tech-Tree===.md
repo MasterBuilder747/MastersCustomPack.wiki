@@ -2,18 +2,18 @@ The tech tree is essentially the backbone of all progression in this pack. It pr
 
 Although this pack does have a lot of tech mods, it should be noted that compared to magic mods, tech mods do not have nearly as much content as magic mods. You will have a much easier time progressing each tech mod than magic mod.
 
-Progression goes through each major tech mod, but there are some exceptions, as noted. These will also be separated by stages to group some together or to separate some apart:
+Progression goes through each major tech mod, but there are some exceptions, as noted. To progress to the next mod, you must be able to obtain a significant resource, item, or ability at the end of that mod. This item is not only used for gating, but will be checked with your questbook to continue to the next stage. The progression is as follows:
 
 Early game: The grind for survival and basic things!
 
-0. Early game (Charcoal pit, Horsepower, Tinkers Complement)
+0. Early game (Charcoal pit, Horsepower, Tinkers Complement, TiC, IE alloy furnace), tools/armor
 
-0. Metals (TiC, IE alloy furnace), better tools
+Early Mid Game: the start of basic tech!
 
-1. Factory Tech (excludes end game of mod, added later on) (once you make the Quartz synthesizer, you start gem prospecting)
-2. Immersive Engineering (Machines are gated behind stages to ensure progression, also some like the arc furnace, are ruled out for now)
-3. Immersive Petroleum (The start of oil processing, lubricant used for compressed iron)
-4. Immersive Tech (better power gen [4096], distilled water is only required and steam to make compressed iron)
+1. Factory Tech (excludes end game of mod, added later on) (once you make the Quartz synthesizer, you start gem prospecting and magic tree), make circuits to make IE blocks
+2. Immersive Engineering (Machines are gated behind stages to ensure progression, also some like the arc furnace, are ruled out for now), hvy block
+3. Immersive Petroleum (The start of oil processing, mv power gen [1024], lubricant used for compressed iron), staged for IT
+4. Immersive Tech (hv power gen [4096], distilled water is only required and steam to make compressed iron)
 5. Pnematiccraft (oil processing pt2): Make PCBs with pressure chamber > Use them for assembly line > use that for the refinery, produces LPG, Kerosene, and PnC gasoline [IP gasoline is different!]
 6. Magneticcraft (oil processing pt3): use PnC PCBs for block components for blocks to start > produces steam and power (MnC Joules) more efficiently [steam gen, solar tower/mirror, etc.] > refinery once certain machines are made
 
