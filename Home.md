@@ -1,28 +1,32 @@
-Welcome to the AAA wiki! Here you can find all the information on the pack! Tons of elements are changed, tweaked, and recreated for gameplay here! I have been updating this wiki to keep track of all of the things that I have been working on, so here you go! ;)
+AAA, or Adventures of Automation Ages, is a Tech-focused pack in 1.12.2 with a decent amount of magic as well.
 
-Current state for pack development:
-[x] completed
-[-] in progress 
-[] soon tm
+I have taken off a lot of mods as you can see with the latest update to keep the focus on Gregtech, the core tech mod and the backbone of all of the pack's progression. Once I have implemented all of GT's progression, I will move on and add more. Notice all mods that are simple and do not add signifigant content, for quality of life, bug fixing, etc are still here. Here is the development cycle of content mods:
 
-Normal Pack:
-* add and experiment with mods (0.1-0.5) [x]
-* core phase: main tech and magic prog (0.6.x) [-]
-* add in all other prog trees (0.7.x) [-]
-* exploration phase: world gen (0.8.x) []
-* resource rebalencing of costs (0.9.x) []
-* Pack official release after final playtesting (1.0.x) []
+Note that these mods also include the addons along with it.
+number) Description (analogy): content mod list
+*optional/might consider
 
-Survival Pack:
-* add/remove mods from normal pack (1.1.x) []
-* reduce resource costs (1.2.x) []
-* increase exploration cost (1.3.x) []
-* release pack after extensive playtesting (2.0.x) []
+Main pack: All content mods, normal instance
+1) Main tech prog (tech backbone): Gregtech, Modular Machinery, Tinker's Construct (early tech), other early tech mods
+2) Additional tech mods (the meat around the tech backbone): AA, AR, NC, *PnC, *MnC, IE, *FT, EiO, TE, Avar, ExC
+3) Food expansion/exploration mods (for more challenging exploration): Pam's, CwBH, structure spawning mod, 
+4) Magic mods: TC, ExU2, Bot, NP, Emb2, BM
 
-Skyblock pack: 
-* add/remove mods from normal pack (2.1.x) []
-* increase resource costs (2.2.x) []
-* release pack after extensive playtesting (3.0.x) []
+Survival Pack: Add survival mods to existing content experience
+1) Player-based survival mods
+2) Harder mobs over time
+3) Mods that make the early game harder
+4) Some extra mods
+
+Skyblock pack: Rewrites the content mod progression
+* This completely removes the entire exploration aspect of the pack, including space
+* but more emphasis on resource automation
+* Progressing in magic and tech takes longer as the cost of making things is significantly more
+* Early game is completely changed for single dirt block progression
+1) remove appropriate mods that are not needed and replace them with skyblock mods
+2) redo the tech progression in areas needed, adding more cost to every recipe
+3) do the same for "meat" tech mods
+4) do the same for magic mods
 
 Pack links:
 * [Curseforge page](https://minecraft.curseforge.com/projects/masters-custom-pack)
