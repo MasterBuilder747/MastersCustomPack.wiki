@@ -1,4 +1,4 @@
-AAA, or Adventures of Automation Ages, is a Tech-focused pack in 1.12.2 with a decent amount of magic as well.
+AAA, or Adventures of Automation Ages, is a Tech-focused pack in 1.12.2 with a decent amount of magic as well. The old name of this was Master's custom pack. Please ignore that in the link of this repo.
 
 I have taken off a lot of mods as you can see with the latest update to keep the focus on Gregtech, the core tech mod and the backbone of all of the pack's progression. Once I have implemented all of GT's progression, I will move on and add more. Notice all mods that are simple and do not add signifigant content, for quality of life, bug fixing, etc are still here. Here is the development cycle of content mods:
 
