@@ -37,10 +37,20 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 # Crafting tweaks:
 * All furnace smelting to ingot is disabled, use the smeltery instead.
 * Any recipe where you can change how a block looks (ex: smooth sandstone, chiseled sandstone, etc) will be removed in favor of simply chiseling the block to its other type. There are also many other chiseling recipes as well. Chisels are only obtainable through TiC.
-* Hoppers now need to be casted from molten iron in a smeltry.
+* Hoppers now need to be casted from molten iron using a wooden hopper in a smeltry.
 * Iron bars now require iron rods (TiC iron tool rods work too)
 * Glass cannot be smelted from sand, instead it is casted from molten glass (which can still be from sand)
 * Any vanilla recipes requiring a gem (eg. jukebox) will not require gems.
-* Leather now has a process to be created: each mob will now drop its own hide > scrap it with flint > wash it in a cauldron/barrel of water > wash it in tannin (water and bark by right clicking a log with flint) > dry it on a drying rack [this is also a JEI info page]
-* Torches now need to be "ignited" with either a flint and steel or a fire starter. All fuel types are used, but burn time is taken into account with how many the recipe yields. Also, torches can burn in the equivalent amount compared to the recipes.
-* Planks cannot be crafted form logs. Use a chopping block for that instead.
+* Leather now has a process to be created: each mob will now drop its own hide > scrap it with flint > wash it in a cauldron/barrel of water > wash it in tannin (water and bark by right clicking a log with flint) > dry it on a drying rack [this is also in JEI info]
+* Torches now need to be "ignited" with either a flint and steel or a fire starter. They can also be created in other ways later on. All fuel types are used, but burn time is taken into account with how many the recipe yields. Also, torches have a burn time that is the equivalent amount used in the recipes.
+* Planks cannot be crafted from logs. Use a chopping block for that instead.
+
+# Visual/Client tweaks
+
+You are allowed to change any of these tweaks, as it does not affect gameplay in any way:
+
+* Items will now drop on the ground in the right way. Also harvesting block has more fancy textures.
+* Your inventory and other UIs have a slight blur effect in the background, you are allowed to remove blur if it lags.
+* Better foliage is in the pack. By default only minimal effects are enabled. Feel free to change this based on your computer's specs. You are also welcome to disable the mod in its settings.
+* Fov is now reduced when sprinting. However, because of this, your overall fov might need to be decreased.
+* Dynamic Surroundings is in the pack for immersive sounds. Lots of noises have been disabled or changed in volume.
