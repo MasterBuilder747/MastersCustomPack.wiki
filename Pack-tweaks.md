@@ -25,6 +25,7 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 
 # Gameplay tweaks:
 * YOU CANNOT PUNCH WOOD!!!  Well you can, but it won't drop anything.
+* All of the clutter of items in JEI is now massively reduced by 85% with LegibleNEI. Now searching for what you want to craft is actually easy to find!
 * Villager trading is disabled. When you right click any villager, no UI will come up. The tab is disabled in JEI. This allows for emeralds to simply be used as the gem itself rather than a trading currency. Emerald ore also won't spawn. It is gamestaged permanently.
 * All armor and tools are disabled (modded included) and are also unobtainable. Use Tinker's construct and armory instead. There are a few exceptions, with powered armor and tools, and some endgame ones.
 * Because armor and tools are disabled, enchanting and anvil crafting is also disabled. Lapis will only have a gem use. XP will have a greater use than just enchanting. You are already able to obtain all enchantments and more in the form of modifiers, and plus they can't break and can be improved.
