@@ -30,9 +30,9 @@ This list has very limited info. There are also other progression trees that occ
 
 ## Gregtech (Late game)
 7. IV: NuclearCraft
-8. LuV: Applied Energistics 2
+8. LuV: Applied Energetics 2
 9. ZPM: Mekanism
 
 ## Endgame
 10. UV: Draconic Evolution
-11. "MAX": Avarita/Extended crafting
+11. "MAX": Avarita/Extended crafting/Alchemistry
