@@ -33,6 +33,7 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 * Charcoal's burn time is now reduced to 800 ticks. It also cannot be smelted from logs. Use a charcoal pit for that instead. This is to ensure a progression with burn time items, so that lignite coal can be in between charcoal and coal.
 * All clay and porcelain products cannot be smelted in a furnace. Instead they need to be fired in a kiln.
 * Obsidian cannot be created in a smeltery.
+* Right click harvesting is disabled. Use a kama instead.
 
 # Crafting tweaks:
 * All furnace smelting to ingot is disabled, use the smeltery instead.
