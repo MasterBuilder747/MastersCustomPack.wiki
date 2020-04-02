@@ -1,1 +1,3 @@
 AAA, or Adventures of Automation Ages, is a Tech-focused expert pack with lots of exploration and other things in 1.12.2 that features Gregtech as the main tech mod for its progression.
+
+This wiki is only to explain everything that was changed from the default game. This is not to teach you how to play each mod, for the most part. Some info will be given about the mod when explaining the changes, but not in full detail.
