@@ -1,22 +1,28 @@
-For ore generation, please see the appropriate page.
+# Ore veins
 
-The world generation of AAA will be revamped to my liking, removing any messy features that any world gen mod adds.
+Probably the first thing you want to know, since jeiresources doesn't help anyways :3 
+Ore gen will be done through gregtech's large veins. In development, I had tried many approaches to do large veins differently, with cofh world, and another mod, but there were too many bugs and instability, so for most of the part, the generator is done by gregtech.
 
-For now the generator will be Biomes O plenty. You will not have the option to change the generator type. Upon world creation, you can only enable/disable cheats, and change the game mode. The world itself has many tweaks:
+Spreadsheet: 
+
+# Overworld
+
+## Biomes
+The world generator will be Biomes O plenty. You will not have the option to change the generator type. Upon world creation, you can only enable/disable cheats, and change the game mode. The world itself has many tweaks:
 
 Many biomes are removed/replaced for ease of realism and walking through. Any similar biomes are removed.
 
 The following vanilla biomes are replaced with BoP biomes:
 
-* forest, birch, flower, and hill variants are replaced with the BoP woodland biome.
-* mountain biome, but not modified, is replaced with the BoP mountain biome. Leaving modified is intentional and produces stunning results.
-* taiga, hills, and mountains, but not giant taiga and hills, are replaced with Coniferous Forest.
-* ice plains are replaced with snowy tundra.
-* snowy taiga, hills, and _wooded_ mountains replaced with BoP snowy forest.
-* snowy taiga mountains are replaced with alps.
+* forest, birch, flower, and hill variants > BoP woodland biome.
+* mountain biome, but not modified > BoP mountain biome. 
+    * Leaving modified is intentional and produces stunning results.
+* taiga, hills, and mountains, but not giant taiga and hills > Coniferous Forest.
+* ice plains > snowy tundra.
+* snowy taiga, hills, and _taiga_ mountains > BoP snowy forest.
+* snowy taiga mountains > alps.
 
-Along with vanilla changes, there are many BoP biomes that don't fit the specified format of world gen, so the following biomes are removed from gen and registry:
-
+The following biomes are removed from generation:
 * xeric_shrubland
 * fen
 * bayou
@@ -43,10 +49,16 @@ Along with vanilla changes, there are many BoP biomes that don't fit the specifi
 * brushland
 * ominous_woods
 
-With less biomes to generate, unfortunately there are some biome misplacements, so there are plans to try to fix the issue of unatural biome intersections of varying temperature.
+## Structures
 
+# Nether
 
-Nether generation:
-
-Biomes removed:
+## Biomes
+Removed:
 * corrupted_sands
+
+NetherEx is also in the pack for better or worse
+
+# End
+
+## Structures
