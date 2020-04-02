@@ -34,6 +34,9 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 * All clay and porcelain products cannot be smelted in a furnace. Instead they need to be fired in a kiln.
 * Obsidian cannot be created in a smeltery.
 * Right click harvesting is disabled. Use a kama instead.
+* JouneyMap and deathpoints is staged.
+* The one probe, for seeing info on blocks, now requires a probe, which is a bauble.
+* Step assist is available pretty early on as this pack emphasizes a lot on exploration. Apply two pistons on any TiC boots.
 
 # Crafting tweaks:
 * All furnace smelting to ingot is disabled, use the smeltery instead.
