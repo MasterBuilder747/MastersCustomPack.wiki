@@ -7,6 +7,7 @@ Gregtech is the main mod of the tech progression, and serves as the backbone for
 * Steam machines will be disabled in gregtech. As soon as you start, you will go right into LV.
 * GT EU power will be directly converted from RF using a special Modular Machinery transformer for each tier. There is a minimum RF/t required before proceeding into each voltage tier.
 * Each voltage tier has a secondary mod that is unlocked for use as a companion for many other things you might need to do in your progression. Each one is stated below.
+* When you unlock any mod in progression, it doesn't mean that you can use every block in the mod. Only certain features will be available upon unlocking depending on the mod and tier. You will likely unlock the rest of the blocks as you progress further.
 
 # Progression
 
