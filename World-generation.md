@@ -23,9 +23,9 @@ The following vanilla biomes are replaced with BoP biomes:
 * snowy taiga mountains > alps.
 
 The following biomes are removed from generation:
+* shrubland
 * xeric_shrubland
 * fen
-* bayou
 * quagmire
 * marsh
 * flower_island
@@ -33,20 +33,22 @@ The following biomes are removed from generation:
 * wetland
 * mystic_grove
 * maple_woods
+* orchard
 * land_of_lakes
 * bog
-* eucalyptus_forest
 * wasteland
 * mangrove
+* dead_forest
+* corrupted_sands
 * dead_swamp
 * pasture
 * lush_swamp
 * tropical_island
-* lavender_fields
+* grassland
+* origin_island
 * origin_beach
 * rainforest
 * sacred_springs
-* brushland
 * ominous_woods
 
 ## Structures
@@ -56,6 +58,8 @@ The following biomes are removed from generation:
 ## Biomes
 Removed:
 * corrupted_sands
+
+## Structures
 
 NetherEx is also in the pack for better or worse
 
