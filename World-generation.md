@@ -53,6 +53,10 @@ The following BoP biomes are removed from generation:
 
 ## Structures
 
+Disabled vanilla structures:
+* Villages
+* Fossils
+
 # Nether
 
 ## Biomes
@@ -62,8 +66,13 @@ Removed BoP:
 
 ## Structures
 
+Dungeons now spawn less
+
 NetherEx is also in the pack for better or worse
 
 # End
 
 ## Structures
+
+Custom added structures will spawn
+* chaos dragon
