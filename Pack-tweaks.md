@@ -60,3 +60,5 @@ You are allowed to change any of these tweaks, as it does not affect gameplay in
 * Fov is now reduced when sprinting. However, because of this, your overall fov might need to be decreased.
 * Dynamic Surroundings is in the pack for immersive sounds. Lots of noises have been disabled or changed in volume.
 * BetterFPS and FoamFix is in the pack for performance.
+* Armor toughness and protection now properly shows on your HUD, even with values larger than 20.
+* Your hunger now shows saturation and cooldown, and food tooltips are shown on food.
