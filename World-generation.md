@@ -22,7 +22,7 @@ The following vanilla biomes are replaced with BoP biomes:
 * snowy taiga, hills, and _taiga_ mountains > BoP snowy forest.
 * snowy taiga mountains > alps.
 
-The following biomes are removed from generation:
+The following BoP biomes are removed from generation:
 * shrubland
 * xeric_shrubland
 * fen
@@ -56,7 +56,8 @@ The following biomes are removed from generation:
 # Nether
 
 ## Biomes
-Removed:
+
+Removed BoP:
 * corrupted_sands
 
 ## Structures
