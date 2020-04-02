@@ -1,4 +1,4 @@
-Minecraft is still minecraft...right? Well, ya, but I have changed a lot of things for it to be somewhat compatible with the pack, as well as tweaked for sake of playability. A lot of elements that I have found either not useful for the pack or just annoying I have removed or tweaked.
+Minecraft is still minecraft...right? Well, yes, but a lot of things have been tweaked for sake of realism.
 
 NOTE: This is most likely not a complete list. Expect more tweaks than this.
 
