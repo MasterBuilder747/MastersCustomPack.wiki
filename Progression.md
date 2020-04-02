@@ -34,4 +34,4 @@ This list has very limited info. See this spreadsheet for more details:
 
 ## Endgame
 10. UV: Draconic Evolution
-11. MAX/Avarita/Extended crafting
+11. "MAX": Avarita/Extended crafting
