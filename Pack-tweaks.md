@@ -45,6 +45,7 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 * Leather now has a process to be created: each mob will now drop its own hide > scrap it with flint > wash it in a cauldron/barrel of water > wash it in tannin (water and bark by right clicking a log with flint) > dry it on a drying rack [this is also in JEI info]
 * Torches now need to be "ignited" with either a flint and steel or a fire starter. They can also be created in other ways later on. All fuel types are used, but burn time is taken into account with how many the recipe yields. Also, torches have a burn time that is the equivalent amount used in the recipes.
 * Planks cannot be crafted from logs. Use a chopping block for that instead.
+* Paper now requires chad or wood pulp. Chad is made by smashing sugarcane.
 
 # Visual/Client tweaks
 
