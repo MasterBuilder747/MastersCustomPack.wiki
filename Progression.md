@@ -11,7 +11,7 @@ Gregtech is the main mod of the tech progression, and serves as the backbone for
 
 # Progression
 
-This list has very limited info. See this spreadsheet for more details: 
+This list has very limited info. There are also other progression trees that occur in the background of normal progression. See this spreadsheet for more details: 
 
 ## Pre-gregtech (Early Game)
 
