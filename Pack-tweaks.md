@@ -24,11 +24,14 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 * Clay will now spawn underground in small clusters of small amounts. This is to ensure that it won't be a problem finding it.
 
 # Gameplay tweaks:
+* YOU CANNOT PUNCH WOOD!!!
 * Villager trading is disabled. When you right click any villager, no UI will come up. The tab is disabled in JEI. This allows for emeralds to simply be used as the gem itself rather than a trading currency. Emerald ore also won't spawn. It is gamestaged permanently.
 * All armor and tools are disabled (modded included) and are also unobtainable. Use Tinker's construct and armory instead. There are a few exceptions, with powered armor and tools, and some endgame ones.
 * Because armor and tools are disabled, enchanting and anvil crafting is also disabled. Lapis will only have a gem use. XP will have a greater use than just enchanting. You are already able to obtain all enchantments and more in the form of modifiers, and plus they can't break and can be improved.
 * Lots of loottables for structures and mobs are tweaked to not spawn any armor, tools, or other items. I won't go into the details, there's a lot.
 * The brewing stand are gamestage locked until you find each of them. You can still harvest and pick the item up. After that, you can craft and place them down. Cauldrons are found in witch huts in swamp biomes, and brewing stands are found in igloos.
+* Charcoal's burn time is now reduced to 800 ticks. It also cannot be smelted from logs. Use a charcoal pit for that instead. This is to ensure a progression with burn time items, so that lignite coal can be in between charcoal and coal.
+* All clay and porcelain products cannot be smelted in a furnace. Instead they need to be fired in a kiln.
 
 # Crafting tweaks:
 * All furnace smelting to ingot is disabled, use the smeltery instead.
@@ -38,3 +41,5 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 * Glass cannot be smelted from sand, instead it is casted from molten glass (which can still be from sand)
 * Any vanilla recipes requiring a gem (eg. jukebox) will not require gems.
 * Leather now has a process to be created: each mob will now drop its own hide > scrap it with flint > wash it in a cauldron/barrel of water > wash it in tannin (water and bark by right clicking a log with flint) > dry it on a drying rack [this is also a JEI info page]
+* Torches now need to be "ignited" with either a flint and steel or a fire starter. All fuel types are used, but burn time is taken into account with how many the recipe yields. Also, torches can burn in the equivalent amount compared to the recipes.
+* Planks cannot be crafted form logs. Use a chopping block for that instead.
