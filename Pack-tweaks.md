@@ -1,0 +1,40 @@
+Minecraft is still minecraft...right? Well, ya, but I have changed a lot of things for it to be somewhat compatible with the pack, as well as tweaked for sake of playability. A lot of elements that I have found either not useful for the pack or just annoying I have removed or tweaked.
+
+NOTE: This is most likely not a complete list. Expect more tweaks than this.
+
+# World generation
+## Above ground
+* The default world type is removed, in favor of a clean world spawn. The biomes O' plenty world generator is selected, and has a few tweaks to it as well. Structures still spawn. See the world generation page for more details.
+* Many boring vanilla biomes are replaced with the Biomes O' Plenty version of them. See the world generation page for the specific replacement list.
+* Trees now have an improved look. Many other topsoil vegetation features are generated.
+* Many new structures in all dimensions spawn and may contain useful or required loot for exploration.
+* New mobs spawn: deer, ducks, snails, turkeys, penguins, netherEx mobs
+* Mobs now spawn in timed stages. Certain intervals of time may pass, and harder ones may appear. This is to ensure that the early game isn't too overwhelming with difficult mobs. See the world generation page for details.
+* Gravel iron, copper, and zinc ores spawn. They are only for the early game, and cannot be processed past 1x.
+
+## Underground
+* Caves are now gigantic, span for many chunks, and are much more immersive, thanks to Yung's better caves. This is not only to improve the caving experience, but also to be able to find large veins much more easily. Gregtech veins won't have above ground nuggets for each vein to compensate for this.
+* Lots of cave features such as stalagmites and cave roots spawn beneath.
+* Quark underground biomes spawn.
+* Large, rare dungeons may spawn underground. These have lots of loot in them.
+* Gem ores are disabled. Gem prospecting from metal ores is the method of obtaining them instead. Only metal ores will spawn, as well as redstone and coal. Ores are spawn in collections of large veins. See world generation to access info on the veins generated.
+   * Actually additions lush caves generate and contain all six types of gems, which starts the gem prospecting progression.
+* Stone monster egg blocks will not spawn, but silverfish spawners still exist in end dungeons.
+* The three stone variants, dirt, and gravel will spawn less often in favor of finding ore more often, as they get in the way but are still useful for both decoration and functionality.
+* Clay will now spawn underground in small clusters of small amounts. This is to ensure that it won't be a problem finding it.
+
+# Gameplay tweaks:
+* Villager trading is disabled. When you right click any villager, no UI will come up. The tab is disabled in JEI. This allows for emeralds to simply be used as the gem itself rather than a trading currency. Emerald ore also won't spawn. It is gamestaged permanently.
+* All armor and tools are disabled (modded included) and are also unobtainable. Use Tinker's construct and armory instead. There are a few exceptions, with powered armor and tools, and some endgame ones.
+* Because armor and tools are disabled, enchanting and anvil crafting is also disabled. Lapis will only have a gem use. XP will have a greater use than just enchanting. You are already able to obtain all enchantments and more in the form of modifiers, and plus they can't break and can be improved.
+* Lots of loottables for structures and mobs are tweaked to not spawn any armor, tools, or other items. I won't go into the details, there's a lot.
+* The brewing stand are gamestage locked until you find each of them. You can still harvest and pick the item up. After that, you can craft and place them down. Cauldrons are found in witch huts in swamp biomes, and brewing stands are found in igloos.
+
+# Crafting tweaks:
+* All ore to ingot smelting is disabled, use the smeltery instead
+* Any recipe where you can change how a block looks (ex: smooth sandstone, chiseled sandstone, etc) will be removed in favor of simply chiseling the block to its other type. There are also many other chiseling recipes as well. Chisels are only obtainable through TiC.
+* Hoppers now need to be casted from molten iron in a smeltry.
+* Iron bars now require iron rods (TiC iron tool rods work too)
+* Glass cannot be smelted from sand, instead it is casted from molten glass (which can still be from sand)
+* Any vanilla recipes requiring a gem (eg. jukebox) will not require gems.
+* Leather now has a process to be created: each mob will now drop its own hide > scrap it with flint > wash it in a cauldron/barrel of water > wash it in tannin (water and bark by right clicking a log with flint) > dry it on a drying rack [this is also a JEI info page]
