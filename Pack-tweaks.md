@@ -59,3 +59,4 @@ You are allowed to change any of these tweaks, as it does not affect gameplay in
 * Better foliage is in the pack. By default only minimal effects are enabled. Feel free to change this based on your computer's specs. You are also welcome to disable the mod in its settings.
 * Fov is now reduced when sprinting. However, because of this, your overall fov might need to be decreased.
 * Dynamic Surroundings is in the pack for immersive sounds. Lots of noises have been disabled or changed in volume.
+* BetterFPS and FoamFix is in the pack for performance.
