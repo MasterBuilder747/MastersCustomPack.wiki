@@ -15,7 +15,7 @@ This list has very limited info. See this spreadsheet for more details:
 ## Pre-gregtech (Early Game)
 
 0. Survival: Nothing > Ores, metalworking, and tools
-   * HP > CP > TiCc > TiC > Gretech metalworking tools
+   * HorsePower > Charcoal Pit > Tinker's complement > Tinker's construct > Gregtech metalworking tools
 1. Factory tech: Metal parts > Power generation
 2. Immersive Engineering: Better power generation
    * IE LV > IE MV > IE HV
