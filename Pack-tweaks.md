@@ -31,7 +31,7 @@ NOTE: This is most likely not a complete list. Expect more tweaks than this.
 * The brewing stand are gamestage locked until you find each of them. You can still harvest and pick the item up. After that, you can craft and place them down. Cauldrons are found in witch huts in swamp biomes, and brewing stands are found in igloos.
 
 # Crafting tweaks:
-* All ore to ingot smelting is disabled, use the smeltery instead
+* All furnace smelting to ingot is disabled, use the smeltery instead.
 * Any recipe where you can change how a block looks (ex: smooth sandstone, chiseled sandstone, etc) will be removed in favor of simply chiseling the block to its other type. There are also many other chiseling recipes as well. Chisels are only obtainable through TiC.
 * Hoppers now need to be casted from molten iron in a smeltry.
 * Iron bars now require iron rods (TiC iron tool rods work too)
