@@ -64,4 +64,4 @@ You are allowed to change any of these tweaks, as it does not affect gameplay in
 * Armor toughness and protection now properly shows on your HUD, even with values larger than 20.
 * Your hunger now shows saturation and cooldown, and food tooltips are shown on food.
 * There is discord integration available to be able to chat with others by text, if the pack was in a server
-* Discord will also show that you are in fact playing this pack, press semicolon to access the configuration menu.
+* Discord will also show that you are in fact playing this pack, press F7 to access the configuration menu.
